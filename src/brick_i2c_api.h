@@ -124,6 +124,10 @@ typedef struct {
     uint8_t angle;
 } brick_device_servo_180_impl_t;
 
+    typedef struct {
+        uint8_t motor;
+    }brick_device_stepper_motor_impl_t;
+
 /**
  * @union brick_device_impl_t
  * @brief Contains device-specific implementation data.
@@ -133,6 +137,7 @@ typedef union {
     brick_device_led_double_impl_t led_double;
     brick_device_led_rgb_impl_t led_rgb;
     brick_device_servo_180_impl_t servo_180;
+    brick_device_stepper_motor_impl_t stepper_motor;
 } brick_device_impl_t;
 
 //====================================================================================
